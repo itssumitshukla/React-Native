@@ -4,11 +4,13 @@ import { StyleSheet, Text, View, Button, TextInput } from "react-native";
 export default function App() {
   return (
     <View style={styles.appContainer}>
-      <View>
+      <View style={styles.inputCOntainer}>
         <TextInput placeholder="Your Course Goal" />
         <Button title="Add Goal" />
       </View>
-      <View></View>
+      <View>
+        <Text>List of Goals</Text>
+      </View>
       <View></View>
     </View>
   );
@@ -17,5 +19,9 @@ export default function App() {
 const styles = StyleSheet.create({
   appContainer: {
     padding: 50,
+  },
+  inputCOntainer: {
+    flexDirection: "row",
+    justifyContent: "space-between",
   },
 });
