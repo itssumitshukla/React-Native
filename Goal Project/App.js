@@ -5,7 +5,7 @@ export default function App() {
   return (
     <View style={styles.appContainer}>
       <View style={styles.inputCOntainer}>
-        <TextInput placeholder="Your Course Goal" />
+        <TextInput style={styles.textInput} placeholder="Your Course Goal" />
         <Button title="Add Goal" />
       </View>
       <View>
@@ -23,5 +23,12 @@ const styles = StyleSheet.create({
   inputCOntainer: {
     flexDirection: "row",
     justifyContent: "space-between",
+  },
+  textInput: {
+    borderWidth: 1,
+    borderColor: "red",
+    width: "80%",
+    marginRight: 8,
+    padding: 8,
   },
 });
