@@ -35,7 +35,7 @@ const styles = StyleSheet.create({
     paddingTop: 50,
     paddingHorizontal: 16,
   },
-  inputCOntainer: {
+  inputContainer: {
     flex: 1,
     flexDirection: "row",
     justifyContent: "space-between",
