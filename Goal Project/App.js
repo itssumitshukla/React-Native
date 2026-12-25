@@ -9,7 +9,7 @@ export default function App() {
         <Button title="Add Goal" />
       </View>
       <View>
-        <Text>List of Goals</Text>
+        <Text style={styles.goalsContainer}>List of Goals</Text>
       </View>
       <View></View>
     </View>
@@ -18,6 +18,7 @@ export default function App() {
 
 const styles = StyleSheet.create({
   appContainer: {
+    flex: 1,
     paddingTop: 50,
     paddingHorizontal: 16,
   },
@@ -25,7 +26,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    paddingBottom: 24,
+    marginBottom: 24,
     borderBottomWidth: 1,
     borderBottomColor: "red",
   },
@@ -35,5 +36,8 @@ const styles = StyleSheet.create({
     width: "70%",
     marginRight: 8,
     padding: 8,
+  },
+  goalsContainer: {
+    flex: 5,
   },
 });
