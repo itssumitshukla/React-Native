@@ -1,5 +1,12 @@
 import { useState } from "react";
-import { StyleSheet, Text, View, Button, TextInput } from "react-native";
+import {
+  StyleSheet,
+  Text,
+  View,
+  Button,
+  TextInput,
+  ScrollView,
+} from "react-native";
 
 export default function App() {
   const [enteredGoalText, setEnteredGoalText] = useState("");
@@ -17,7 +24,7 @@ export default function App() {
   }
 
   return (
-    <View style={styles.appContainer}>
+    <ScrollView style={styles.appContainer}>
       <View style={styles.inputContainer}>
         <TextInput
           style={styles.textInput}
@@ -33,7 +40,7 @@ export default function App() {
           </View>
         ))}
       </View>
-    </View>
+    </ScrollView>
   );
 }
 
