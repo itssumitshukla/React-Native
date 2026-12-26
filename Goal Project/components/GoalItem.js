@@ -1,8 +1,8 @@
 import { StyleSheet } from "react-native";
 
-function GoalItem() {
+function GoalItem(props) {
   <View style={styles.goalItem}>
-    <Text style={styles.goalText}>{itemData.item.text}</Text>
+    <Text style={styles.goalText}>{props.text}</Text>
   </View>;
 }
 
