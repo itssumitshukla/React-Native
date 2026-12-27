@@ -1,6 +1,17 @@
+import { useState } from "react";
 import { StyleSheet, View, TextInput, Button } from "react-native";
 
 function GoalInput(props) {
+  const [enteredGoalText, setEnteredGoalText] = useState("");
+
+  function goalInputHandler(enteredText) {
+    setEnteredGoalText(enteredText);
+  }
+
+  function addGoalHandler() {
+    props.onAddGoal(enteredGoalText);
+  }
+
   return (
     <View style={styles.inputContainer}>
       <TextInput
@@ -8,7 +19,7 @@ function GoalInput(props) {
         placeholder="Your course goal!"
         onChangeText={goalInputHandler}
       />
-      <Button title="Add Goal" onPress={props.onAddGoal} />
+      <Button title="Add Goal" onPress={addGoalHandler} />
     </View>
   );
 }
