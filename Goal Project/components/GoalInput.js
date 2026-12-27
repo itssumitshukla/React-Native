@@ -1,6 +1,6 @@
 import { StyleSheet, View, TextInput, Button } from "react-native";
 
-function GoalInput() {
+function GoalInput(props) {
   return (
     <View style={styles.inputContainer}>
       <TextInput
@@ -8,7 +8,7 @@ function GoalInput() {
         placeholder="Your course goal!"
         onChangeText={goalInputHandler}
       />
-      <Button title="Add Goal" onPress={addGoalHandler} />
+      <Button title="Add Goal" onPress={props.onAddGoal} />
     </View>
   );
 }
