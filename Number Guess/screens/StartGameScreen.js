@@ -1,8 +1,10 @@
 import { TextInput, View, Text, StyleSheet } from "react-native";
 
 import PrimaryButton from "../components/PrimaryButton";
+import { useState } from "react";
 
 function StartGameScreen() {
+  const [enteredNumber, setEnteredNumber] = useState("");
   return (
     <View style={styles.inputContainer}>
       <TextInput
