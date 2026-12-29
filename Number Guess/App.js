@@ -10,6 +10,7 @@ export default function App() {
         style={styles.rootScreen}
         source={require("./assets/images/background.png")}
         resizeMode="cover"
+        imageStyle={styles.backgroundImage}
       >
         <Text>React</Text>
       </ImageBackground>
@@ -21,5 +22,8 @@ export default function App() {
 const styles = StyleSheet.create({
   rootScreen: {
     flex: 1,
+  },
+  backgroundImage: {
+    opacity: 0.15,
   },
 });
