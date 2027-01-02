@@ -1,7 +1,13 @@
-import { Text } from "react-native";
+import { View, Text } from "react-native";
 
 function GameScreen() {
-  return <Text>Game Screen!</Text>;
+  return;
+  <View>
+    <Text>Opponents Guess!</Text>; Guess
+    <View>
+      <Text>Higher or Lower?</Text>; + -;
+    </View>
+  </View>;
 }
 
 export default GameScreen;
